@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="styles.css">
+    <title>Piedra, Papel o Tijera</title>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🪨 Piedra, Papel o Tijera</h1>
+
+    <img class="gif" src="https://media1.tenor.com/m/QKmR0a0tS9AAAAAd/cat-ready.gif">
+
+    <p><b>Instrucciones:</b><br>
+    Elige piedra, papel o tijera. La computadora elegirá también.  
+    ¡Gana el que tenga la mejor jugada!</p>
+
+    <a class="btn" onclick="startGame()">¡Comenzar!</a>
+
+    <div id="game" style="display:none; margin-top:30px;">
+        <a class="btn" onclick="play('piedra')">🪨 Piedra</a>
+        <a class="btn" onclick="play('papel')">📄 Papel</a>
+        <a class="btn" onclick="play('tijera')">✂ Tijera</a>
+
+        <p id="resultado" style="font-size:1.3rem; margin-top:20px;"></p>
+    </div>
+
+    <br><br>
+    <a class="btn" href="index.html">⬅ Volver al Inicio</a>
+
+</div>
+
+<script src="piedra.js"></script>
+</body>
+</html>
